@@ -44,7 +44,7 @@
   /* background: linear-gradient(135deg, #0047AB    ,#CBAACB    ); */
     /* background: linear-gradient(135deg, #F6E05E  ,#5D2FB2    ); */
     /* background: linear-gradient(135deg, #F3C6C0,#D8B4DD  ); */
-    background: linear-gradient(135deg, #FF6F61,   #98FB98);
+    background: linear-gradient(135deg, yellow, #FFA07A,  #32CD32);
   border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
   filter: blur(100px);
   animation: liquid-animation 20s infinite alternate;

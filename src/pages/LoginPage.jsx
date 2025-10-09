@@ -35,7 +35,7 @@ const LoginPage = () => {
       await loginAuth(email, password_hash);
       navigate('/home');
     } catch (err) {
-      console.error(error);
+      console.error(err);
       setError('Failed to log in. Please check your email and password_hash.');
     } finally {
       setLoading(false);
