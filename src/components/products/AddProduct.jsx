@@ -408,7 +408,7 @@ const AddProduct = () => {
               <div className="card-body">
                 {/* Header/Title */}
                 <h2 className="card-title text-center mb-4 product-form-title">
-                  Add New Product :shopping_bags:
+                  Add New Product 🛍️
                 </h2>
                 {/* The main form element, tied to the handleSubmit function. */}
                 <form onSubmit={handleSubmit} className="product-form">
